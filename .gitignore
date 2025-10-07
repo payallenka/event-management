@@ -1,0 +1,42 @@
+# Exclude everything by default
+*
+
+# Include only frontend and backend directories
+!frontend/
+!frontend/**
+!backend/
+!backend/**
+
+# Exclude node_modules in any directory
+**/node_modules/
+node_modules/
+
+# Exclude build outputs
+**/target/
+**/build/
+**/dist/
+
+# Exclude IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Exclude OS files
+.DS_Store
+Thumbs.db
+
+# Exclude logs
+*.log
+logs/
+
+# Exclude environment files
+.env
+.env.local
+.env.production
+
+# Exclude package-lock files (optional - some prefer to include them)
+package-lock.json
+
+# Include README if you want
+!README.md
